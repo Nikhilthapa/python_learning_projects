@@ -1,0 +1,250 @@
+# thislist = ["apple", "banana", "cherry"]
+# print(len(thislist))
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist.insert(2, "watermelon")
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist[1:3] = ["watermelon"]
+# print(thislist)
+
+
+# thislist = ["apple", "banana", "cherry"]
+# thistuple = ("kiwi", "orange")
+# thislist.extend(thistuple)
+# print(thislist)
+
+
+# thislist = ["apple", "banana", "cherry"]
+# for x in thislist:
+#   print(x)
+
+# thislist = ["apple", "banana", "cherry"]
+# for i in range(len(thislist)):
+#   print(i)
+
+
+
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+
+# newlist = [x for x in fruits if "a" in x]
+
+# print(newlist)  
+
+# thislist = ["apple", "banana", "cherry"]
+# mylist = thislist.copy()
+# print(mylist)
+
+
+# list1 = ["a", "b", "c"]
+# list2 = [1, 2, 3]
+
+# list3 = list1 + list2
+# print(list3)
+# thistuple = tuple(("apple", "banana", "cherry")) # note the double round-brackets
+# print(thistuple)
+
+
+# thistuple = ("apple", "banana", "cherry")
+# y = ("apple",)
+# thistuple -= y
+
+# print(thistuple)
+
+# fruits = ("apple", "banana", "cherry")
+
+# (green, yellow, red) = fruits
+
+# print(green)
+# print(yellow)
+# print(red)
+
+
+# fruits = ("apple", "banana", "cherry", "strawberry", "raspberry")
+
+# (green, yellow, *red) = fruits
+
+# print(green)
+# print(yellow)
+# print(red)
+
+
+
+# fruits = ("apple", "mango", "papaya", "pineapple", "cherry")
+
+# (green, *tropic, red) = fruits
+
+# print(green)
+# print(tropic)
+# print(red)
+
+# tuple1 = ("a", "b" , "c")
+# tuple2 = (1, 2, 3)
+
+# tuple3 = tuple1 + tuple2
+# print(tuple3)
+# fruits = ("apple", "banana", "cherry")
+# mytuple = fruits * 2
+
+# print(mytuple)
+
+# thisset = {"apple", "banana", "cherry"}
+
+# x = thisset.pop()
+
+# print(x)
+
+# print(thisset)
+
+# set1 = {"a", "b", "c"}
+# set2 = {1, 2, 3}
+
+# set3 = set1.union(set2)
+# print(set3)
+
+
+# set1 = {"a", "b", "c"}
+# set2 = {1, 2, 3}
+
+# set3 = set1 | set2
+# print(set3)
+
+# set1 = {"a", "b", "c"}
+# set2 = {1, 2, 3}
+# set3 = {"John", "Elena"}
+# set4 = {"apple", "bananas", "cherry"}
+
+# myset = set1 | set2 | set3 | set4
+# print(myset)
+
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+
+# # set1.intersection_update(set2)
+# set3 = set1.difference(set2)
+# set4=set1-set2
+# print(set4)
+# print(set3)
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+
+# set3 = set1.symmetric_difference(set2)
+
+# print(set3)
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+
+# set3 = set1 ^ set2
+# print(set3)
+# thisdict = dict(name = "John", age = 36, country = "Norway")
+# print(thisdict)
+
+
+
+
+# def tri_recursion(k):
+#   if(k > 0):
+#     result = k + tri_recursion(k - 1)
+#     print('()()',result)
+#   else:
+#     result = 0
+#   return result
+
+# print("Recursion Example Results:")
+# tri_recursion(6)
+# x = lambda a : a + 10
+# print(x(5))
+
+# mystr = "banana"
+# for iter in mystr:
+#     print(iter)
+
+# myit = iter(mystr)
+
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+
+# class MyNumbers:
+#   def __iter__(self):
+#     self.a = 1
+#     return self
+
+#   def __next__(self):
+#     if self.a <= 20:
+#       x = self.a
+#       self.a += 1
+#       return x
+#     else:
+#       raise StopIteration
+
+# myclass = MyNumbers()
+# myiter = iter(myclass)
+# print('()()()',myiter)
+# for x in myiter:
+#   print(x)
+
+# class Car:
+#   def __init__(self, brand, model):
+#     self.brand = brand
+#     self.model = model
+
+#   def move(self):
+#     print("Driving",self.brand)
+
+# class Boat:
+#   def __init__(self, brand, model):
+#     self.brand = brand
+#     self.model = model
+
+#   def move(self):
+#     print("Sailing",self.brand)
+
+# class Plane:
+#   def __init__(self, brand, model):
+#     self.brand = brand
+#     self.model = model
+
+#   def move(self):
+#     print("Flying",self.brand)
+
+# car1 = Car("Ford", "Mustang")       #Create a Car object
+# boat1 = Boat("Ibiza", "Touring 20") #Create a Boat object
+# plane1 = Plane("Boeing", "747")     #Create a Plane object
+# # print('this is car', car1)
+# for x in (car1, boat1, plane1):
+#   x.move()
+
+
+# import datetime
+
+# # x = datetime.datetime.now()
+# x = datetime.datetime(2020, 5, 17)
+
+# y = datetime.datetime(2018, 6, 1)
+
+# print(x)
+
+# print(y.strftime("%B"))
+
+
+# txt = "The rain in Spain"
+# x = txt.split(" ")
+# print(x)
+
+# import re
+
+# txt = "The rain in Spain"
+# x = re.search("ai", txt)
+# print(x) #this will print an object
+
+print("Enter your name:")
+name = input()
+print(f"Hello {name}")
+
+
+
