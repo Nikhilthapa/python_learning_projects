@@ -242,9 +242,67 @@
 # x = re.search("ai", txt)
 # print(x) #this will print an object
 
-print("Enter your name:")
-name = input()
-print(f"Hello {name}")
+# input_value = input("Enter a value: ")
+
+# def even_or_odd(num):
+#     if num % 2 == 0:
+#         return "Even"
+#     else:
+#         return "Odd"
+    
+# if __name__ == "__main__":
+#     try:
+#         number = int(input_value)
+#         result = even_or_odd(number)
+#         print(f"The number {number} is {result}.")
+#     except ValueError:
+#         print("Please enter a valid integer.")
+
+"""
+Even or odd
+"""
+"""
+inputValue=input('enter the value:- ')
+def evenOrOdd(num):
+    if num%2==0:
+        return "even"
+    else:
+        return "odd"
+    
+if __name__=="__main__":
+    try:
+        number=int(inputValue)
+        result=evenOrOdd(number)
+        print(f'your number is {number} and it is {result}')
+    except:
+        print('Enter valid number')
+
+"""
+
+""" 
+plaindrom or not
+
+userInput=input('enter the string:- ')
+
+def plaindromOrNot(str):
+    try:
+        plaindrom=str[::-1]
+        if(plaindrom==str):
+            return "palindrom"
+        else:
+            return "Not Plaindrom"
+    except:
+        print('integer are not allowed')
 
 
+if __name__=="__main__":
+    try:
+        print('printing',userInput)
+        checkInput=str(userInput)
+        result=plaindromOrNot(checkInput)
+        print(f'this is {result}')
+    except:
+        print('Invalid')
 
+
+"""
