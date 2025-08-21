@@ -303,6 +303,89 @@ if __name__=="__main__":
         print(f'this is {result}')
     except:
         print('Invalid')
+"""
+
+
+'factorial Number'
+
+"""
+value=input('Enter the number:- ')
+def factorial(num):
+    result=1
+    for i in range(2,num+1):
+        result*=i
+    return f'{num} fibonaci number is {result}'
+
+if __name__=="__main__":
+    try:
+        userInput=int(value)
+        result=factorial(userInput)
+        print(result)
+    except:
+        print("invalid Input")
+
+
+"""
+
+
+'fibbonacci Series'
+
+"""
+inputValue=input('Enter the value:- ')
+
+def fibonacciSeries(num):
+    result=[]
+    a,b=0,1
+    for i in range(num):
+        result.append(a)
+        a,b=b,a+b
+    return result
+
+if __name__=="__main__":
+    try:
+        userInput=int(inputValue)
+        result=fibonacciSeries(userInput)
+        print(result)
+    except:
+        print('Invalid')
+"""
+
+
+
+
+"same anagram"
+"""
+"Question:- 👉 Write a function that checks if two strings are anagrams (same letters, different order). Ignore spaces and case sensitivity.
+
+✅ Example: "listen" and "silent" → True
+
+Test Cases:
+
+Input: "Listen", "Silent"
+Output: True   # (ignoring case, both have same letters)
+
+Input: "Hello", "World"
+Output: False  
+
+"""
+"""
+def anagramOrnot(str):
+    firstElement=sorted(str[0].lower())
+    for i in range(1,len(str)):
+        sortedValue=sorted(str[i].lower())
+        if(firstElement==sortedValue):
+            return True
+        else:
+            return False
+
+
+if __name__=="__main__":
+    try:
+        input=["Listen", "Silent"]
+        print(anagramOrnot(input))
+    except:
+        print('Invalid Request')
+
 
 
 """
