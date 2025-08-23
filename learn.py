@@ -355,6 +355,7 @@ if __name__=="__main__":
 
 "same anagram"
 """
+1)
 "Question:- 👉 Write a function that checks if two strings are anagrams (same letters, different order). Ignore spaces and case sensitivity.
 
 ✅ Example: "listen" and "silent" → True
@@ -385,7 +386,119 @@ if __name__=="__main__":
         print(anagramOrnot(input))
     except:
         print('Invalid Request')
+"""
+
+
+"""
+2)
+count Frequency 
+Input= [1, 2, 2, 3, 3, 3]
+Output= {1: 1, 2: 2, 3: 3}
+
+Input= ["apple", "banana", "apple", "orange", "banana", "apple"]
+Output= {"apple": 3, "banana": 2, "orange": 1}
+
+def frequency(arr):
+    hashMap={}
+    print('this is hello',arr)
+    for i in range(len(arr)):
+        if arr[i] in hashMap :
+            hashMap[arr[i]]+=1
+        else:
+            hashMap[arr[i]]=1
+    return hashMap
+
+if __name__=="__main__":
+        value=[1, 2, 2, 3, 3, 3]
+        result=frequency(value)
+        print(result)
+"""
+
+
+""""""
+
+
+"""
+3)
+remove duplicates
+
+Input= [1, 2, 2, 3, 1, 4, 4]
+Output= [1, 2, 3, 4]
+
+Input= ["a", "b", "a", "c", "b"]
+Output= ["a", "b", "c"]
+
+
+def delDuplicate(arr):
+    hashMap={}
+    for i in range(len(arr)):
+        hashMap[arr[i]]=1
+    result=[]
+    for key,value in hashMap.items():
+       result.append(key)
+    return result
+
+if __name__=="__main__":
+    input=["a", "b", "a", "c", "b"]
+    print(delDuplicate(input))
+
+second Solution:- 
+ it is for relative order
+def delDuplicate(arr):
+    seen = set()
+    result = []
+    for x in arr:
+        if x not in seen:
+            result.append(x)
+            seen.add(x)
+    return result
+
+
+"""
+
+
+"""
+4)
+find the Second Largest
+
+Input= [10, 20, 4, 45, 99]
+Output: 45
+
+Input= [5, 5, 5, 5]
+Output: None 
+
+def secondLargest(nums):
+    uniqueVal=set(nums)
+    sortedValue=sorted(uniqueVal)
+    if len(sortedValue)==1:
+        return None
+    return sortedValue[len(sortedValue)-2]
+
+if __name__=="__main__":
+    input= [10, 20, 4, 45, 99]
+    print(secondLargest(input))
+"""
 
 
 
 """
+5)
+reverse the word
+
+Input= "I love Python"
+Output= "Python love I"
+
+Input= "Data Science is fun"
+Output= "fun is Science Data"
+
+def reverseTheSentence(str):
+    val=str.split()[::-1]
+    return " ".join(val)
+
+if __name__=="__main__":
+    Input= "I love Python"
+    print(reverseTheSentence(Input))
+
+"""
+
+
