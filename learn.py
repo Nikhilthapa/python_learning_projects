@@ -502,3 +502,60 @@ if __name__=="__main__":
 """
 
 
+
+"Phase 2):- "
+
+"""
+1) two sum
+# nums = [2, 7, 11, 15], target = 9
+# op=[0, 1]   # (2 + 7 = 9)
+
+# nums = [3, 2, 4], target = 6
+# op=[1, 2]   # (2 + 4 = 6)
+
+def twoSum(nums,target):
+    hashMap={}
+    for i  in range(len(nums)):
+        hashMap[nums[i]]=i
+    for i in range(len(nums)):
+        val=target-nums[i]
+        if val in hashMap:
+            if hashMap[val]!=0:
+                return [i,hashMap[val]] 
+    return []
+
+
+if __name__=="__main__":
+   nums = [3, 2, 4]
+   target = 6
+   print(twoSum(nums,target))
+"""
+
+
+
+"""
+2) Merge Intervals
+Input: [[1,3],[2,6],[8,10],[15,18]]
+Output: [[1,6],[8,10],[15,18]]
+
+Input: [[1,4],[4,5]]
+Output: [[1,5]]
+
+
+
+def merge(self, intervals: List[List[int]]) -> List[List[int]]:
+        intervals.sort()
+        result = []
+        prev = intervals[0]
+        for i in range(1, len(intervals)):
+            if prev[1] >= intervals[i][0]:
+                prev[1] = max(prev[1], intervals[i][1])
+            else:
+                result.append(prev)
+                prev = intervals[i]
+        result.append(prev)
+        return result
+"""
+
+
+
